@@ -1,0 +1,6 @@
+[
+  {"id":101,"title":"Etikettendrucker im Versand streikt","open":true,"team":"it"},
+  {"id":102,"title":"Zugang für Buchhaltung eingerichtet","open":false,"team":"it"},
+  {"id":103,"title":"Scanner in Halle 3 ohne Verbindung","open":true,"team":"net"},
+  {"id":104,"title":"Neuer Arbeitsplatz im Einkauf","open":true,"team":"it"}
+]

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knotenpunkt · IT-Service</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="work.js"></script>
+<script defer src="ui.js"></script>
+<body>
+<header>KNOTENPUNKT &nbsp; / &nbsp; IT-SERVICE <a href="tests.html">Tests öffnen ↗</a></header>
+<main>
+<h1>Schichtübergabe</h1>
+<p>Prüfen Sie die Verbindung und übernehmen Sie die offenen Fälle.</p>
+<section><h2>01 &nbsp; Systemcheck</h2>
+<button id="start">Schicht starten</button>
+<button id="check">Dienst prüfen</button>
+<label><input type="checkbox" id="offline"> Ausfall simulieren</label>
+<p id="status" role="status">Noch nicht verbunden</p></section>
+<section><h2>02 &nbsp; Eingang</h2>
+<select id="source" aria-label="Datenquelle"><option value="tickets.json">Regelbetrieb</option><option value="empty.json">Keine Aufträge</option><option value="missing.json">Fehlende Datei</option><option value="broken.json">Defekte Daten</option></select>
+<button id="refresh">Aktualisieren</button>
+<p id="info" role="status">Noch keine Abfrage</p><div id="list"></div></section>
+<section><h2>03 &nbsp; Zuständigkeit</h2><p id="detail" role="status">Wählen Sie einen Fall im Eingang.</p></section>
+</main></body></html>
